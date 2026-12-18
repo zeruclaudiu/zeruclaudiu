@@ -6,6 +6,11 @@ Actualmente estoy aprendiendo programación y desarrollo web, mejorando mis cono
 
 ### 🚀 Tecnologías y herramientas
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,linux,docker,vscode,idea" />
+</p>
+
+
 - Java
 - HTML5
 - CSS3
