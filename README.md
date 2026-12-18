@@ -29,3 +29,13 @@ Puedes encontrar en mis repositorios ejercicios y prácticas de programación re
 ---
 
 ⭐ Gracias por visitar mi perfil.
+
+
+### 📊 Mis estadísticas de GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zeruclaudiu&show_icons=true&theme=tokyonight&locale=es)
+
+### 💻 Lenguajes más utilizados
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zeruclaudiu&layout=compact&theme=tokyonight&locale=es)
+
