@@ -20,12 +20,16 @@ Actualmente estoy aprendiendo programación y desarrollo web, mejorando mis cono
 - Linux
 - Docker
 
+
 ### 📚 Actualmente aprendiendo
 
-- Desarrollo web
-- Programación orientada a objetos
-- Bases de datos
-- Entornos de desarrollo
+- 🌐 Desarrollo de aplicaciones web.
+- ☕ Programación con Java.
+- 🗄️ Bases de datos y SQL.
+- 🎨 HTML y CSS.
+- ⚙️ JavaScript.
+- 🐧 Administración de sistemas Linux.
+
 
 ### 📂 Mis proyectos
 
